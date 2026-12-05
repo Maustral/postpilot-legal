@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#06101e">
-  <meta name="description" content="PostPilot ayuda a organizar el flujo editorial y crear borradores para redes sociales desde Android.">
-  <title>PostPilot | Tu centro de operaciones editoriales</title>
+  <meta name="description" content="Conoce PostPilot: una aplicación Android local-first para planificar misiones editoriales, investigar temas y preparar borradores con IA.">
+  <title>PostPilot | Operaciones editoriales para Android</title>
   <link rel="icon" type="image/png" href="postpilot-app-icon.png">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -17,68 +17,244 @@
         <span>Post<span>Pilot</span></span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#producto">Producto</a>
+        <a href="#funcionamiento">Cómo funciona</a>
+        <a href="#interfaz">Interfaz</a>
         <a href="privacy-policy.html">Privacidad</a>
-        <a href="data-deletion.html">Tus datos</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Tu estudio editorial, en Android</p>
-          <h1><span class="gradient-text">Ideas claras.</span><br>Contenido con dirección.</h1>
-          <p class="hero-copy">PostPilot te ayuda a organizar misiones editoriales, investigar temas y preparar borradores para tus redes. Tus cuentas siguen bajo tu control: tú decides qué conectas y autorizas las acciones disponibles.</p>
+    <section class="product-hero">
+      <div class="container product-hero-grid">
+        <div class="product-hero-copy">
+          <p class="eyebrow">Plataforma editorial personal · Android</p>
+          <h1>De una idea a un <span class="gradient-text">flujo editorial claro.</span></h1>
+          <p class="hero-copy">PostPilot organiza misiones de contenido en un solo lugar. Escribe un objetivo, deja que la app planifique las tareas, investigue fuentes y prepare borradores que puedes revisar desde tu teléfono.</p>
           <div class="hero-actions">
-            <a class="button" href="#informacion">Conoce PostPilot</a>
-            <a class="button button-secondary" href="privacy-policy.html">Ver privacidad</a>
-            <a class="button button-secondary" href="postpilot-app-icon.png" download>Descargar icono 1024 × 1024</a>
+            <a class="button" href="#funcionamiento">Explorar el flujo</a>
+            <a class="button button-secondary" href="#estado">Ver qué está disponible</a>
+          </div>
+          <div class="hero-facts" aria-label="Características principales">
+            <span>Local-first</span><span>OpenRouter configurable</span><span>Sin VPS obligatorio</span>
           </div>
         </div>
-        <div class="icon-showcase" aria-label="Identidad visual de PostPilot">
-          <img src="postpilot-app-icon.png" alt="Icono de PostPilot">
-          <span class="orbit-label">Planifica · Crea · Organiza</span>
+
+        <div class="product-preview-wrap">
+          <div class="product-preview-label"><span></span> VISTA ILUSTRATIVA · ESTADO INICIAL</div>
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-status"><span>9:41</span><span>● ● ▰</span></div>
+              <div class="phone-appbar">
+                <div class="phone-brand">
+                  <img src="postpilot-app-icon.png" alt="">
+                  <strong>Post<span>Pilot</span></strong>
+                </div>
+                <span class="phone-menu" aria-hidden="true">☰</span>
+              </div>
+              <div class="phone-content">
+                <div class="phone-agent">
+                  <span class="agent-dot"></span>
+                  <div><strong>Agente en espera</strong><small>Crea una misión para comenzar</small></div>
+                </div>
+                <div class="phone-progress-card">
+                  <div class="phone-card-heading"><span>Progreso general</span><span class="zero-ring">0%</span></div>
+                  <div class="phone-meter"><i></i></div>
+                  <small>Sin misión activa</small>
+                </div>
+                <div class="phone-section-title">Qué está haciendo ahora</div>
+                <div class="phone-task-card">
+                  <span class="task-art">P</span>
+                  <div><strong>Esperando una nueva instrucción</strong><small>El trabajo se guarda en este dispositivo</small></div>
+                </div>
+                <div class="phone-section-title">Actividad reciente</div>
+                <div class="phone-empty"><span>↗</span><div><strong>Tu espacio de trabajo</strong><small>Las tareas aparecerán al crear una misión.</small></div></div>
+                <div class="phone-cta">＋ &nbsp; Crear misión</div>
+              </div>
+              <div class="phone-tabs">
+                <span class="selected">⌂<small>Inicio</small></span><span>✣<small>Misiones</small></span>
+                <span>▤<small>Editorial</small></span><span>◷<small>Inteligencia</small></span><span>⚙<small>Ajustes</small></span>
+              </div>
+            </div>
+          </div>
+          <p class="preview-caption">Recreación visual del estado vacío de Inicio. No muestra cuentas conectadas ni métricas ficticias.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="informacion">
+    <section class="product-section" id="producto">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Información y transparencia</p>
-          <h2>Diseñado para trabajar desde tu dispositivo</h2>
-          <p>PostPilot mantiene en el teléfono tus misiones y borradores. Al activar una integración, los datos necesarios pueden enviarse al proveedor que elijas o a la plataforma social para realizar la función que autorizaste.</p>
+        <div class="product-section-heading">
+          <p class="eyebrow">Qué es PostPilot</p>
+          <h2>Un espacio de trabajo editorial, no otro panel de publicaciones.</h2>
+          <p>La app convierte un objetivo expresado en lenguaje natural en una misión persistente con tareas, contexto y resultados. El teléfono conserva el control del proceso; los servicios externos se utilizan solo cuando una función los necesita.</p>
         </div>
-        <div class="card-grid">
-          <a class="legal-card" href="privacy-policy.html">
-            <span class="card-icon" aria-hidden="true">◈</span>
-            <h3>Política de privacidad</h3>
-            <p>Qué información puede procesar la app, dónde se utiliza y cómo se protege.</p>
-            <span class="text-link">Leer la política →</span>
-          </a>
-          <a class="legal-card" href="data-deletion.html">
-            <span class="card-icon" aria-hidden="true">⌫</span>
-            <h3>Eliminación de datos</h3>
-            <p>Pasos para borrar los datos del dispositivo y revocar una conexión social.</p>
-            <span class="text-link">Ver instrucciones →</span>
-          </a>
+        <div class="principle-grid">
+          <article class="principle-card">
+            <span class="principle-number">01</span>
+            <h3>Dirige por objetivos</h3>
+            <p>Describe el tema, la audiencia, el idioma y el resultado que buscas. También puedes iniciar desde plantillas de ciencia, clima o tecnología.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">02</span>
+            <h3>Conserva el contexto</h3>
+            <p>Misiones, tareas, borradores y preferencias se guardan en el dispositivo para que el trabajo no dependa de una sesión de chat.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">03</span>
+            <h3>Avanza con transparencia</h3>
+            <p>La app distingue entre tareas en curso, borradores y capacidades que aún requieren integración. No presenta una publicación o una métrica como real si no se verificó.</p>
+          </article>
         </div>
-        <div class="notice">
-          <span aria-hidden="true">i</span>
-          <div><strong>La autorización siempre es tuya.</strong> PostPilot no pide tu contraseña de Facebook o TikTok. El inicio de sesión se realiza en el flujo oficial de cada plataforma y las capacidades dependen de sus permisos y aprobaciones.</div>
+      </div>
+    </section>
+
+    <section class="product-section workflow-section" id="funcionamiento">
+      <div class="container">
+        <div class="product-section-heading">
+          <p class="eyebrow">Dinámica de trabajo</p>
+          <h2>Un ciclo sencillo, con el estado a la vista.</h2>
+          <p>Cada misión mantiene su propio objetivo y registro local. Las capacidades de publicación dependen de la integración oficial y de los permisos de la plataforma.</p>
+        </div>
+        <div class="workflow-list">
+          <article class="workflow-step">
+            <span class="workflow-index">01</span>
+            <div><h3>Escribes la misión</h3><p>Ejemplo: “Investiga ciencia y tecnología con fuentes confiables y prepara tres borradores originales en español”.</p></div>
+            <span class="state-chip state-ready">Disponible</span>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-index">02</span>
+            <div><h3>PostPilot organiza tareas</h3><p>La instrucción se convierte en un plan de investigación, verificación, redacción y memoria, con estados que puedes consultar.</p></div>
+            <span class="state-chip state-ready">Disponible</span>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-index">03</span>
+            <div><h3>Investiga y prepara borradores</h3><p>El motor consulta fuentes disponibles, contrasta información y guarda el contenido resultante en Editorial para revisión.</p></div>
+            <span class="state-chip state-ready">Flujo local</span>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-index">04</span>
+            <div><h3>Revisas y conectas plataformas</h3><p>La autenticación social utiliza el inicio oficial. Publicar directamente requiere permisos, configuración y capacidades de API habilitadas; no está activo en esta versión.</p></div>
+            <span class="state-chip state-pending">En desarrollo</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section interface-section" id="interfaz">
+      <div class="container">
+        <div class="product-section-heading">
+          <p class="eyebrow">Interfaz de la aplicación</p>
+          <h2>Cinco áreas para seguir el trabajo sin perder el hilo.</h2>
+          <p>La navegación actual está diseñada para teléfono y prioriza el estado de la misión, el contenido local y la configuración del usuario.</p>
+        </div>
+        <div class="interface-grid">
+          <article class="interface-card"><span class="interface-icon">⌂</span><div><h3>Inicio</h3><p>Estado del agente, misión seleccionada, progreso y actividad reciente guardada en el dispositivo.</p></div><span class="interface-label">Estado y actividad</span></article>
+          <article class="interface-card"><span class="interface-icon">✣</span><div><h3>Misiones</h3><p>Crea objetivos, revisa tareas, consulta el historial y empieza con una plantilla temática.</p></div><span class="interface-label">Planificación local</span></article>
+          <article class="interface-card"><span class="interface-icon">▤</span><div><h3>Editorial</h3><p>Consulta los borradores de la misión seleccionada. El estado de borrador no significa que se haya publicado.</p></div><span class="interface-label">Contenido local</span></article>
+          <article class="interface-card"><span class="interface-icon">◷</span><div><h3>Inteligencia</h3><p>Muestra conteos locales de misiones y borradores. Audiencia e ingresos aparecen como no disponibles hasta tener integraciones reales.</p></div><span class="interface-label">Sin métricas inventadas</span></article>
+          <article class="interface-card"><span class="interface-icon">⚙</span><div><h3>Ajustes</h3><p>Configura OpenRouter, preferencias editoriales y el estado de las conexiones sociales.</p></div><span class="interface-label">Configuración y seguridad</span></article>
+          <article class="interface-card interface-card-highlight">
+            <span class="interface-icon">↗</span>
+            <div><h3>Una instrucción natural</h3><p>En lugar de configurar automatizaciones complejas, empiezas describiendo el objetivo que quieres trabajar.</p></div>
+            <span class="interface-label">Diseñada para móvil</span>
+          </article>
+        </div>
+        <p class="interface-note">La imagen del teléfono arriba es una recreación informativa del estado inicial de la app; la interfaz y los datos pueden cambiar durante el desarrollo.</p>
+      </div>
+    </section>
+
+    <section class="product-section architecture-section" id="arquitectura">
+      <div class="container architecture-grid">
+        <div>
+          <p class="eyebrow">Arquitectura local-first</p>
+          <h2>El teléfono coordina. Internet conecta los servicios necesarios.</h2>
+          <p>PostPilot no necesita un VPS ni un servidor dedicado para guardar misiones y ejecutar su flujo local. Para generar texto con IA se conecta a OpenRouter; para investigar necesita fuentes accesibles y conexión a internet.</p>
+          <ul class="architecture-list">
+            <li><span>En el dispositivo</span><small>Misiones, tareas, perfiles editoriales, borradores y recuperación del trabajo.</small></li>
+            <li><span>Proveedor elegido</span><small>OpenRouter procesa las solicitudes de generación que el usuario envía.</small></li>
+            <li><span>Plataformas sociales</span><small>Meta o TikTok requieren autorización oficial y limitan las acciones por permisos y revisión.</small></li>
+          </ul>
+        </div>
+        <aside class="architecture-panel">
+          <div class="architecture-node architecture-device"><span class="node-symbol">▯</span><div><strong>Tu Android</strong><small>Misiones · borradores · memoria</small></div><b>LOCAL</b></div>
+          <div class="architecture-connector"><i></i><span>Solicitudes necesarias</span><i></i></div>
+          <div class="architecture-node"><span class="node-symbol">✦</span><div><strong>OpenRouter</strong><small>Generación de contenido con el modelo elegido</small></div><b>EXTERNO</b></div>
+          <div class="architecture-node"><span class="node-symbol">◎</span><div><strong>Meta / TikTok</strong><small>Solo después de autorizar y si la API lo permite</small></div><b>CONDICIONAL</b></div>
+          <p>La conexión a servicios externos puede transmitir los datos necesarios para la función solicitada. Consulta la <a href="privacy-policy.html">política de privacidad</a>.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="product-section status-section" id="estado">
+      <div class="container">
+        <div class="product-section-heading">
+          <p class="eyebrow">Estado del producto</p>
+          <h2>Lo que hace hoy y lo que todavía no promete.</h2>
+          <p>PostPilot está en desarrollo y pruebas. Esta descripción diferencia el flujo funcional local de integraciones que aún no están disponibles en la versión actual.</p>
+        </div>
+        <div class="status-columns">
+          <article class="status-panel">
+            <div class="status-panel-heading"><span class="status-dot available"></span><h3>Disponible en el flujo actual</h3></div>
+            <ul>
+              <li>Crear misiones a partir de texto o plantillas.</li>
+              <li>Guardar estado, tareas y borradores localmente.</li>
+              <li>Consultar fuentes RSS y procesar información para borradores.</li>
+              <li>Recuperar tareas locales tras una interrupción.</li>
+              <li>Configurar OpenRouter y preferencias editoriales.</li>
+            </ul>
+          </article>
+          <article class="status-panel status-panel-muted">
+            <div class="status-panel-heading"><span class="status-dot pending"></span><h3>Requiere configuración o desarrollo</h3></div>
+            <ul>
+              <li>Conectar cuentas: credenciales de desarrollador, OAuth y permisos oficiales.</li>
+              <li>Publicar directamente en Facebook o TikTok: no está habilitado actualmente.</li>
+              <li>Consultar estadísticas reales: requiere endpoints y permisos compatibles.</li>
+              <li>Crear o editar vídeo y gestionar monetización: funciones aún no disponibles.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="honesty-note"><strong>Sin cifras ficticias:</strong> PostPilot no garantiza crecimiento, alcance, publicaciones automáticas ni ingresos. Las funciones dependen del desarrollo, de la conexión a internet y de las reglas de cada proveedor.</div>
+      </div>
+    </section>
+
+    <section class="product-section getting-started" id="empezar">
+      <div class="container getting-started-inner">
+        <div>
+          <p class="eyebrow">Primeros pasos</p>
+          <h2>Cómo empezar a probar PostPilot</h2>
+          <p>La experiencia actual está pensada para preparar contenido de forma local. No necesitas contratar un servidor para probar las misiones.</p>
+        </div>
+        <ol class="getting-started-list">
+          <li><span>1</span><div><strong>Configura OpenRouter</strong><small>Agrega tu propia clave desde Ajustes. Se guarda cifrada en el dispositivo.</small></div></li>
+          <li><span>2</span><div><strong>Elige una plantilla o escribe un objetivo</strong><small>Por ejemplo, investigar un tema con fuentes y redactar borradores en español.</small></div></li>
+          <li><span>3</span><div><strong>Sigue la misión y revisa Editorial</strong><small>Consulta estados y contenido guardado. Un borrador no se publica por sí solo.</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="product-section legal-links-section">
+      <div class="container legal-links-inner">
+        <div><p class="eyebrow">Privacidad y control</p><h2>Tu contenido y tus cuentas merecen claridad.</h2></div>
+        <div class="hero-actions">
+          <a class="button button-secondary" href="privacy-policy.html">Política de privacidad</a>
+          <a class="button button-secondary" href="data-deletion.html">Eliminación de datos</a>
+          <a class="button button-secondary" href="postpilot-app-icon.png" download>Descargar icono de la app</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="site-footer-inner">
-      <span>© 2026 PostPilot · Aplicación Android</span>
+    <div class="site-footer-inner footer-product">
+      <div><a class="brand footer-brand" href="./"><img src="postpilot-app-icon.png" alt=""><span>Post<span>Pilot</span></span></a><p>Herramientas editoriales personales para Android.</p></div>
       <nav class="footer-links" aria-label="Enlaces legales">
         <a href="privacy-policy.html">Privacidad</a>
         <a href="data-deletion.html">Eliminación de datos</a>
+        <a href="https://github.com/Maustral/postpilot-legal">Repositorio</a>
       </nav>
+      <span class="copyright">© 2026 PostPilot · En desarrollo</span>
     </div>
   </footer>
 </body>
