@@ -3,42 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Politica de privacidad - PostPilot</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #08111f; color: #eaf1f8; }
-    body { max-width: 760px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; }
-    a { color: #5ad1ff; }
-  </style>
+  <meta name="theme-color" content="#06101e">
+  <meta name="description" content="Política de privacidad de PostPilot para Android.">
+  <title>Política de privacidad | PostPilot</title>
+  <link rel="icon" type="image/png" href="postpilot-app-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main>
-    <h1>Politica de privacidad de PostPilot</h1>
-    <p><strong>Ultima actualizacion:</strong> 5 de diciembre de 2026</p>
-
-    <h2>Descripcion</h2>
-    <p>PostPilot es una aplicacion local para Android que ayuda a crear borradores y administrar misiones editoriales para redes sociales. El usuario controla las instrucciones y las cuentas que autoriza.</p>
-
-    <h2>Datos almacenados</h2>
-    <ul>
-      <li>Misiones, tareas, borradores y preferencias editoriales se almacenan localmente en el dispositivo.</li>
-      <li>Los tokens de acceso obtenidos mediante Meta o TikTok se protegen mediante almacenamiento cifrado del dispositivo.</li>
-      <li>PostPilot no solicita ni almacena la contrasena personal del usuario.</li>
-      <li>Las claves personales configuradas por el usuario se mantienen cifradas en el dispositivo.</li>
-    </ul>
-
-    <h2>Servicios externos</h2>
-    <p>PostPilot puede enviar instrucciones y texto seleccionado al servicio de inteligencia artificial configurado por el usuario. Si se usa OpenRouter, sus politicas y el procesamiento realizado por el proveedor seleccionado pueden aplicarse a ese contenido.</p>
-    <p>Cuando el usuario conecta Facebook, Meta autoriza directamente el acceso a su cuenta y a las paginas seleccionadas. PostPilot utiliza solo los permisos concedidos y las capacidades oficiales de Meta.</p>
-
-    <h2>Publicacion</h2>
-    <p>PostPilot no debe presentar una accion como realizada si la plataforma no la confirma. Una cuenta o pagina conectada no implica permiso automatico para publicaciones no autorizadas.</p>
-
-    <h2>Eliminacion de datos</h2>
-    <p>Puede eliminar los datos locales desinstalando PostPilot o borrando los datos de la aplicacion desde Android. Puede desconectar Facebook desde Ajustes dentro de PostPilot y revocar la aplicacion desde la configuracion de aplicaciones y sitios web de Meta.</p>
-    <p>Consulte las instrucciones completas en <a href="data-deletion.html">Eliminacion de datos</a>.</p>
-
-    <h2>Contacto</h2>
-    <p>Para consultas sobre esta politica, use el <a href="https://github.com/Maustral/postpilot-legal/issues">repositorio publico de soporte</a>.</p>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="./" aria-label="PostPilot, inicio">
+        <img src="postpilot-app-icon.png" alt="">
+        <span>Post<span>Pilot</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="privacy-policy.html" aria-current="page">Privacidad</a>
+        <a href="data-deletion.html">Tus datos</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="legal-hero">
+      <p class="eyebrow">Transparencia y control</p>
+      <h1>Política de privacidad</h1>
+      <p>Cómo PostPilot trata la información cuando utilizas la aplicación Android y conectas servicios externos.</p>
+      <p class="updated">Última actualización: 5 de diciembre de 2026</p>
+    </section>
+    <div class="legal-layout">
+      <aside class="legal-toc">
+        <strong>En esta página</strong>
+        <nav aria-label="Contenido de la política">
+          <a href="#responsable">Sobre PostPilot</a>
+          <a href="#datos">Información procesada</a>
+          <a href="#uso">Cómo se usa</a>
+          <a href="#terceros">Servicios externos</a>
+          <a href="#seguridad">Seguridad y conservación</a>
+          <a href="#derechos">Control y eliminación</a>
+          <a href="#cambios">Cambios y contacto</a>
+        </nav>
+      </aside>
+      <article class="legal-content">
+        <section id="responsable">
+          <h2>1. Sobre PostPilot</h2>
+          <p>PostPilot es una aplicación para Android que ayuda a organizar tareas editoriales y preparar contenido. Está diseñada para almacenar misiones, borradores y preferencias en el dispositivo. Este sitio publica información sobre la aplicación; no proporciona una cuenta central de PostPilot ni un servicio propio de almacenamiento de perfiles.</p>
+          <p>Las funciones conectadas dependen de la configuración que proporcione el usuario, de los servicios externos utilizados y de los permisos que concedan las plataformas.</p>
+        </section>
+        <section id="datos">
+          <h2>2. Información que puede procesarse</h2>
+          <ul>
+            <li><strong>Contenido creado en la app:</strong> instrucciones, misiones, tareas, borradores y preferencias editoriales almacenados localmente.</li>
+            <li><strong>Credenciales configuradas:</strong> por ejemplo una clave del proveedor de IA, guardada en almacenamiento cifrado del dispositivo.</li>
+            <li><strong>Conexiones sociales:</strong> identificadores de cuenta o página, permisos autorizados y tokens necesarios para la integración. Los tokens se mantienen en almacenamiento cifrado del dispositivo y no en la base de datos editorial local.</li>
+            <li><strong>Contenido que elijas enviar:</strong> textos e instrucciones que se envían a proveedores externos cuando solicitas una función que los requiere.</li>
+          </ul>
+          <p>PostPilot no solicita ni almacena tu contraseña personal de Facebook o TikTok. La autenticación se realiza en las pantallas oficiales de cada plataforma.</p>
+        </section>
+        <section id="uso">
+          <h2>3. Cómo se utiliza la información</h2>
+          <p>La información se utiliza para guardar el progreso de las misiones, crear y revisar borradores, aplicar preferencias editoriales y ejecutar las acciones que autorices. Si pides una generación con IA, el texto necesario se transmite al proveedor configurado para esa solicitud.</p>
+          <p>Si conectas una página de Facebook, la app solicita a Meta los datos permitidos para identificar las páginas disponibles y las capacidades concedidas. El contenido solo se envía a una red social cuando activas una acción compatible y la plataforma la autoriza.</p>
+        </section>
+        <section id="terceros">
+          <h2>4. Servicios externos</h2>
+          <p>Las integraciones se comunican directamente con los proveedores correspondientes o con el endpoint seguro que se configure para completar un flujo OAuth. Esos proveedores pueden recibir datos técnicos y contenido necesario para prestar la función solicitada y aplican sus propias políticas y términos.</p>
+          <ul>
+            <li><a href="https://openrouter.ai/privacy" rel="noopener noreferrer">Política de privacidad de OpenRouter</a>.</li>
+            <li><a href="https://www.facebook.com/privacy/policy/" rel="noopener noreferrer">Política de privacidad de Meta</a>.</li>
+            <li><a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en" rel="noopener noreferrer">Política de privacidad de TikTok</a>.</li>
+          </ul>
+          <p>PostPilot no controla las prácticas de privacidad, la disponibilidad ni la retención de datos de dichos servicios.</p>
+        </section>
+        <section id="seguridad">
+          <h2>5. Seguridad y conservación</h2>
+          <p>Los datos editoriales locales permanecen en el dispositivo hasta que los elimines o borres los datos de la app. Las credenciales y los tokens sociales se guardan por separado en almacenamiento cifrado de Android. No compartas tokens ni claves en capturas, incidencias públicas o mensajes.</p>
+          <p>Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta. Mantén Android actualizado y protege el acceso al dispositivo.</p>
+        </section>
+        <section id="derechos">
+          <h2>6. Tus controles y eliminación</h2>
+          <p>Puedes borrar los datos locales desde los ajustes de Android o desinstalando PostPilot. También puedes revocar el acceso de la app desde los controles de seguridad de Meta o TikTok. La eliminación de la app no borra información que un proveedor externo ya haya conservado conforme a sus políticas.</p>
+          <p>Consulta los pasos en <a href="data-deletion.html">Eliminación de datos</a>.</p>
+        </section>
+        <section id="cambios">
+          <h2>7. Cambios y contacto</h2>
+          <p>Esta política puede actualizarse cuando cambien las funciones o integraciones. La fecha al inicio indica la revisión más reciente. Para consultas generales sobre el sitio, visita el <a href="https://github.com/Maustral/postpilot-legal">repositorio público de PostPilot Legal</a>. No publiques información privada, contraseñas ni tokens.</p>
+        </section>
+        <p class="legal-callout"><strong>Importante:</strong> Conectar una cuenta no significa que la plataforma haya aprobado todas las capacidades. Se aplican los permisos otorgados y las condiciones vigentes del proveedor.</p>
+      </article>
+    </div>
   </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© 2026 PostPilot · Información de privacidad</span>
+      <nav class="footer-links" aria-label="Enlaces legales">
+        <a href="./">Inicio</a>
+        <a href="data-deletion.html">Eliminación de datos</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

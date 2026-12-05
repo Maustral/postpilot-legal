@@ -3,38 +3,94 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eliminacion de datos - PostPilot</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #08111f; color: #eaf1f8; }
-    body { max-width: 760px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; }
-    a { color: #5ad1ff; }
-  </style>
+  <meta name="theme-color" content="#06101e">
+  <meta name="description" content="Instrucciones para eliminar datos locales de PostPilot y revocar conexiones sociales.">
+  <title>Eliminación de datos | PostPilot</title>
+  <link rel="icon" type="image/png" href="postpilot-app-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main>
-    <h1>Solicitud de eliminacion de datos</h1>
-    <p>PostPilot almacena misiones, borradores y preferencias principalmente en el dispositivo Android del usuario. No mantiene una cuenta central ni una base de datos remota propia.</p>
-
-    <h2>Eliminar datos locales</h2>
-    <ol>
-      <li>Abra Ajustes de Android.</li>
-      <li>Seleccione Aplicaciones y luego PostPilot.</li>
-      <li>Seleccione Almacenamiento y toque Borrar datos, o desinstale la aplicacion.</li>
-    </ol>
-
-    <h2>Eliminar la conexion de Facebook</h2>
-    <ol>
-      <li>Abra la configuracion de aplicaciones y sitios web de Meta.</li>
-      <li>Busque la aplicacion PostPilot.</li>
-      <li>Seleccione Eliminar o Revocar y confirme.</li>
-    </ol>
-    <p>Dentro de PostPilot, Configuracion - Cuentas sociales tambien permite revisar las cuentas registradas.</p>
-
-    <h2>Eliminar datos enviados a servicios externos</h2>
-    <p>Para solicitar la eliminacion de datos conservados por OpenRouter o por otro proveedor configurado por el usuario, debe consultar directamente las opciones de eliminacion del proveedor correspondiente.</p>
-
-    <h2>Contacto</h2>
-    <p>Puede reportar una solicitud general mediante el <a href="https://github.com/Maustral/postpilot-legal/issues">repositorio publico de soporte</a>. No publique contrasenas, tokens ni datos personales en ese sistema.</p>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="./" aria-label="PostPilot, inicio">
+        <img src="postpilot-app-icon.png" alt="">
+        <span>Post<span>Pilot</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="privacy-policy.html">Privacidad</a>
+        <a href="data-deletion.html" aria-current="page">Tus datos</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="legal-hero">
+      <p class="eyebrow">Tú mantienes el control</p>
+      <h1>Eliminación de datos</h1>
+      <p>PostPilot está pensado para guardar el trabajo editorial en tu teléfono. Sigue estas instrucciones para borrar los datos locales y retirar permisos de terceros.</p>
+      <p class="updated">Actualizado: 5 de diciembre de 2026</p>
+    </section>
+    <div class="legal-layout">
+      <aside class="legal-toc">
+        <strong>Acceso rápido</strong>
+        <nav aria-label="Contenido de eliminación">
+          <a href="#local">Borrar del dispositivo</a>
+          <a href="#meta">Desconectar Meta/Facebook</a>
+          <a href="#tiktok">Desconectar TikTok</a>
+          <a href="#proveedores">Servicios externos</a>
+          <a href="#alcance">Qué significa eliminar</a>
+        </nav>
+      </aside>
+      <article class="legal-content">
+        <section id="local">
+          <h2>1. Borrar los datos locales de PostPilot</h2>
+          <p>Esta acción elimina del teléfono los datos guardados por la aplicación, como misiones, borradores, preferencias y credenciales almacenadas localmente.</p>
+          <ol class="step-list">
+            <li>Abre <strong>Ajustes</strong> en Android.</li>
+            <li>Entra en <strong>Aplicaciones</strong> y selecciona <strong>PostPilot</strong>.</li>
+            <li>Abre <strong>Almacenamiento</strong> y toca <strong>Borrar datos</strong> o <strong>Borrar almacenamiento</strong>.</li>
+          </ol>
+          <p>También puedes desinstalar PostPilot. Los nombres de los menús pueden variar según el fabricante de tu teléfono.</p>
+        </section>
+        <section id="meta">
+          <h2>2. Revocar la conexión de Meta/Facebook</h2>
+          <ol class="step-list">
+            <li>Abre <a href="https://www.facebook.com/settings?tab=applications" rel="noopener noreferrer">Configuración de aplicaciones y sitios web de Facebook</a>.</li>
+            <li>Busca PostPilot en la lista de aplicaciones conectadas.</li>
+            <li>Selecciona <strong>Eliminar</strong> y confirma la revocación del acceso.</li>
+          </ol>
+          <p>También puedes retirar permisos de páginas desde las herramientas de Meta. Revocar permisos impide futuros accesos, pero no elimina contenido que hayas publicado en Facebook.</p>
+        </section>
+        <section id="tiktok">
+          <h2>3. Revocar la conexión de TikTok</h2>
+          <ol class="step-list">
+            <li>Abre TikTok y ve a <strong>Perfil → Menú → Ajustes y privacidad</strong>.</li>
+            <li>Entra en <strong>Seguridad</strong> o <strong>Permisos de aplicaciones</strong> (el nombre puede variar).</li>
+            <li>Selecciona PostPilot y revoca el acceso.</li>
+          </ol>
+          <p>Si no ves esa opción, revisa la sección de aplicaciones autorizadas en el sitio oficial de TikTok.</p>
+        </section>
+        <section id="proveedores">
+          <h2>4. Datos enviados a proveedores externos</h2>
+          <p>Eliminar PostPilot no borra automáticamente los datos que hayas enviado a OpenRouter, Meta, TikTok u otro servicio. Para solicitar su eliminación, utiliza los controles de privacidad o soporte del proveedor correspondiente.</p>
+          <p>En una generación con IA, revisa también las opciones de privacidad y retención del proveedor que elegiste.</p>
+        </section>
+        <section id="alcance">
+          <h2>5. Alcance de esta solicitud</h2>
+          <p>PostPilot no mantiene un perfil central de usuario ni un almacén propio de misiones en la nube. El borrado de datos locales se realiza desde Android; la revocación de permisos se realiza directamente con cada plataforma.</p>
+          <p>Esta página ofrece instrucciones para que puedas realizar esas acciones. No envíes contraseñas, tokens ni información sensible en reportes públicos.</p>
+        </section>
+        <p class="legal-callout"><strong>Nota:</strong> Eliminar la conexión o los datos de la app no quita publicaciones ya compartidas en tus redes. Para retirarlas, usa las herramientas de la plataforma correspondiente.</p>
+      </article>
+    </div>
   </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© 2026 PostPilot · Control de datos</span>
+      <nav class="footer-links" aria-label="Enlaces legales">
+        <a href="./">Inicio</a>
+        <a href="privacy-policy.html">Política de privacidad</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
