@@ -69,6 +69,12 @@
       status.textContent = wasDenied
         ? "La autorización no se completó. Toca para volver a PostPilot."
         : "Autorización recibida. Toca Abrir PostPilot para completar la conexión.";
+      openApp.addEventListener("click", () => {
+        openApp.textContent = "Abriendo PostPilot...";
+        openApp.setAttribute("aria-disabled", "true");
+        openApp.style.pointerEvents = "none";
+        status.textContent = "Abriendo PostPilot para completar la conexión.";
+      }, { once: true });
     })();
   </script>
 </body>
